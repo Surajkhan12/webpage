@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Elements Demonstration</title>
+</head>
+<body>
+
+    <h1>HTML Elements Demonstration</h1>
+    <p>A webpage built using basic HTML elements only.</p>
+
+    <hr>
+
+    <p>
+        <a href="#about">About</a> |
+        <a href="#lists">Lists</a> |
+        <a href="#table">Table</a> |
+        <a href="#form">Form</a> |
+        <a href="#suraj">Suraj</a>
+    </p>
+
+    <hr>
+
+    <h2 id="about">About HTML</h2>
+    <p>HTML stands for <strong>HyperText Markup Language</strong>. It is used to create <strong><u>web pages</u></strong>.</p>
+
+    <p>This text contains <strong>bold</strong>, <em>italic</em>, <u>underline</u>, <mark>highlighted</mark>, <small>small</small>, <del>deleted</del>, and <ins>inserted</ins> text.</p>
+
+    <p>Water Formula: H<sub>2</sub>O</p>
+    <p>Square: x<sup>2</sup></p>
+
+    <blockquote>"Learning HTML is the first step toward web development."</blockquote>
+
+    <pre>
+This is preformatted text.
+Spaces and line breaks
+are preserved.
+    </pre>
+
+    <hr>
+
+    <h2 id="lists">Lists</h2>
+
+    <h3>Unordered List</h3>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <h3>Ordered List</h3>
+    <ol>
+        <li>Learn HTML</li>
+        <li>Learn CSS</li>
+        <li>Learn JavaScript</li>
+    </ol>
+
+    <h3>Description List</h3>
+    <dl>
+        <dt>HTML</dt>
+        <dd>Structure of a webpage.</dd>
+        <dt>CSS</dt>
+        <dd>Styling of a webpage.</dd>
+    </dl>
+
+    <hr>
+
+    <h2>Image Example</h2>
+    <img src="sample.jpg" alt="Sample Image" width="300">
+
+    <hr>
+
+    <h2 id="table">Student Table</h2>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <caption>Student Information</caption>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Course</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Suraj</td>
+                <td>24</td>
+                <td>HTML</td>
+            </tr>
+            <tr>
+                <td>Bob</td>
+                <td>21</td>
+                <td>CSS</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <h2 id="form">Registration Form</h2>
+    <form action="#">
+        <p>
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name">
+        </p>
+
+        <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email">
+        </p>
+
+        <p>
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password">
+        </p>
+
+        <p>
+            <label for="age">Age:</label><br>
+            <input type="number" id="age" name="age">
+        </p>
+
+        <p>
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob">
+        </p>
+
+        <p>
+            Gender:<br>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+        </p>
+
+        <p>
+            Skills:<br>
+            <input type="checkbox" id="html_skill" name="skills" value="html">
+            <label for="html_skill">HTML</label>
+            <input type="checkbox" id="css_skill" name="skills" value="css">
+            <label for="css_skill">CSS</label>
+            <input type="checkbox" id="js_skill" name="skills" value="javascript">
+            <label for="js_skill">JavaScript</label>
+        </p>
+
+        <p>
+            <label for="country">Country:</label><br>
+            <select id="country" name="country">
+                <option value="india">India</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="40"></textarea>
+        </p>
+
+        <p>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </p>
+    </form>
+
+    <hr>
+
+    <h2>Multimedia</h2>
+    <p>
+        <audio controls>
+            <source src="audio.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </p>
+    <p>
+        <video width="400" controls>
+            <source src="video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </p>
+
+    <hr>
+
+    <h2 id="suraj">FAQ</h2>
+    <details>
+        <summary>What is HTML?</summary>
+        <p>HTML is the standard markup language for creating web pages.</p>
+    </details>
+
+    <hr>
+
+    <footer>
+    <p>&copy; 2026 HTML Demo Page</p>
+    <p>Contact: <a href="mailto:student@example.com">student@example.com</a></p>
+</footer>
+
+</body>
+</html>
